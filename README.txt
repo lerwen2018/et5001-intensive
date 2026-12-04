@@ -2,21 +2,26 @@ ET5001 — Foundations of Innovation and Entrepreneurship
 Five-Day Intensive Teaching & Assessment Package
 7–11 December 2026 · NTUpreneur
 
+LIVE WEBSITE
+------------
+https://lerwen2018.github.io/et5001-intensive/
+
 CONTENTS
 --------
 index.html
-    The course website. Open it in a browser. It includes the overview,
-    the five-day plan, assessment summaries, an interactive peer-adjustment
-    calculator, student preparation checklist and download links.
+    The course website. It includes the overview, five-day plan, assessment
+    summaries, pre-class and post-class surveys, an interactive
+    peer-adjustment calculator, student preparation checklist and downloads.
 
 01_ET5001_Teaching_and_Assessment_Plan.docx
     Faculty-facing master document: course architecture, assessment briefs,
     full rubrics, day-by-day run sheets, teaching notes, student guide and
-    templates.
+    templates, including the survey blueprint.
 
 02_ET5001_Student_Pre-Course_Pack.docx
     Student-facing pre-course guide: what to bring, the five-day journey,
-    assessment at a glance, customer discovery, AI rules and reflection prompts.
+    assessment at a glance, pre/post survey instructions, customer discovery,
+    AI rules and reflection prompts.
 
 03_ET5001_Team_Workbook.docx
     Printable team templates: charter, framework canvas, interview guide,
@@ -34,6 +39,14 @@ index.html
 ET5001_Complete_Package.zip
     All of the above in one archive.
 
+SURVEYS
+-------
+The website includes a pre-class and post-class version of the same 22-item
+survey, adapted from the ET5131 pre-course survey. Students use a 6-digit
+matching code both times. Responses are stored in the browser and can be
+downloaded as a CSV for submission. If centralized collection is preferred,
+replace the download step with a Google Form or LMS link.
+
 KEY ASSUMPTIONS TO CONFIRM
 --------------------------
 1. Dates: Monday 7 – Friday 11 December 2026, 08:30–17:50 daily.
@@ -47,4 +60,4 @@ KEY ASSUMPTIONS TO CONFIRM
    the Opportunity Pitch but the description says "team-based". This package
    treats it as a team submission with peer adjustment.
 
-Prepared for Dr Lerwen Liu · Draft v1.0 · 4 December 2026
+Prepared for Dr Lerwen Liu · Draft v1.1 · 4 December 2026
