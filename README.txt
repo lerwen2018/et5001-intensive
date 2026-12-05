@@ -84,6 +84,17 @@ dashboard. If centralized collection is preferred, run 08_ET5001_Google_Forms_Se
 in Google Apps Script, then paste the published URLs into assets/config.js
 (or use the dashboard to generate config.js) and redeploy.
 
+GOOGLE FORMS SETUP (5 MINUTES)
+-------------------------------
+1. Go to https://script.google.com and create a new project.
+2. Replace Code.gs with 08_ET5001_Google_Forms_Setup.gs.
+3. Run setupET5001() and authorise the script.
+4. Open the "ET5001 Survey Setup" sheet or View → Logs to copy the two
+   published form URLs and the two response-sheet URLs.
+5. Paste the form URLs into assets/config.js (or use the dashboard's
+   "Download config.js"), then redeploy the site. Students will see an
+   "Official form" button on the matching survey tab.
+
 QR CODES
 --------
 The pre/post survey QR code points to:
