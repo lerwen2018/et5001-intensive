@@ -1,0 +1,154 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex,nofollow">
+  <title>ET5001 · Facilitator Dashboard</title>
+  <link rel="stylesheet" href="assets/dashboard.css">
+</head>
+<body>
+<header class="dash-header">
+  <div class="dash-header-inner">
+    <div class="dash-brand">
+      <span class="dash-mark">ET</span>
+      <div><strong>ET5001 Facilitator Dashboard</strong><span>Surveys · teams · Google Forms / Sheets</span></div>
+    </div>
+    <div class="dash-header-actions">
+      <span class="badge badge-local">Local-only</span>
+      <a class="btn btn-ghost" href="index.html">Back to course site</a>
+      <button class="btn btn-primary" id="printDashboard" type="button">Print</button>
+    </div>
+  </div>
+</header>
+
+<main class="dash-main">
+  <nav class="dash-tabs" aria-label="Dashboard sections">
+    <button class="dash-tab active" data-panel="survey" type="button">Survey overview</button>
+    <button class="dash-tab" data-panel="teams" type="button">Team progress</button>
+    <button class="dash-tab" data-panel="google" type="button">Google Forms / Sheets</button>
+  </nav>
+
+  <!-- SURVEY -->
+  <section class="panel active" id="panel-survey">
+    <div class="panel-head">
+      <div>
+        <h1>Survey overview</h1>
+        <p>Import the CSV files downloaded by students. The dashboard matches pre and post responses by the 6-digit code, calculates section averages, and prepares a Google Sheets-ready summary. No data leaves this browser.</p>
+      </div>
+      <div class="upload-row">
+        <label class="btn btn-primary file-input">
+          Import CSV files
+          <input id="csvInput" type="file" accept=".csv,text/csv" multiple>
+        </label>
+        <button class="btn btn-light" id="demoBtn" type="button">Load demo data</button>
+        <button class="btn btn-danger" id="clearSurvey" type="button">Clear</button>
+      </div>
+    </div>
+
+    <div class="stats">
+      <div class="stat"><div class="label">Pre-class responses</div><div class="value" id="statPre">0</div><div class="note">CSV rows with survey_type = pre</div></div>
+      <div class="stat"><div class="label">Post-class responses</div><div class="value" id="statPost">0</div><div class="note">CSV rows with survey_type = post</div></div>
+      <div class="stat"><div class="label">Matched pairs</div><div class="value" id="statMatched">0</div><div class="note">Same 6-digit code in both</div></div>
+      <div class="stat"><div class="label">Mean change</div><div class="value" id="statChange">—</div><div class="note">Post minus pre, all 22 items</div></div>
+    </div>
+
+    <div class="card">
+      <h2>Section averages</h2>
+      <p>Section 1 is scored with Q4 reversed. Bars show the mean on a 1–5 scale.</p>
+      <div class="chart" id="sectionChart"></div>
+      <div class="legend"><span><i style="background:#9fc3e8"></i>Pre-class</span><span><i style="background:#0b2a4a"></i>Post-class</span></div>
+    </div>
+
+    <div class="card">
+      <div style="display:flex;justify-content:space-between;gap:14px;align-items:center;flex-wrap:wrap;margin-bottom:12px">
+        <div><h2 style="margin:0">Matched respondents</h2><p style="margin:0">One row per matching code. Download the summary to import into Google Sheets.</p></div>
+        <button class="btn btn-light" id="downloadSummary" type="button">Download summary CSV</button>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Code</th><th>Name</th><th>Programme</th><th>Pre total</th><th>Post total</th><th>Change</th><th>Pre S1–S6</th><th>Post S1–S6</th></tr></thead>
+          <tbody id="matchedBody"><tr><td colspan="8" class="muted">No data yet. Import CSV files or load the demo.</td></tr></tbody>
+        </table>
+      </div>
+      <div class="notice" id="surveyNotice"></div>
+    </div>
+
+    <div class="card">
+      <h2>Data quality</h2>
+      <div id="qualityBox" class="muted" style="font-size:.82rem">Import at least one pre and one post CSV to see matched pairs and data-quality flags.</div>
+    </div>
+  </section>
+
+  <!-- TEAMS -->
+  <section class="panel" id="panel-teams">
+    <div class="panel-head">
+      <div>
+        <h1>Team progress</h1>
+        <p>Track the eight teams through the five days. Edit names, members, milestones and notes. Data is saved in this browser only.</p>
+      </div>
+      <div class="upload-row">
+        <button class="btn btn-light" id="downloadTeams" type="button">Export team CSV</button>
+        <button class="btn btn-danger" id="resetTeams" type="button">Reset teams</button>
+      </div>
+    </div>
+    <div class="team-grid" id="teamGrid"></div>
+    <div class="notice" id="teamNotice"></div>
+  </section>
+
+  <!-- GOOGLE -->
+  <section class="panel" id="panel-google">
+    <div class="panel-head">
+      <div>
+        <h1>Google Forms / Sheets</h1>
+        <p>This site is static, so the survey exports a CSV instead of writing directly to Google. Use this panel to connect official Google Forms and a Sheet, or to download a question blueprint you can paste into Google Forms.</p>
+      </div>
+    </div>
+
+    <div class="card">
+      <h2>Official collection links</h2>
+      <p>Paste the published URLs for your pre-class and post-class Google Forms, plus the linked Google Sheet. The main course site will show an “Official form” link on the matching survey tab.</p>
+      <div class="config-grid">
+        <div class="field"><label for="preForm">Pre-class Google Form URL</label><input id="preForm" type="url" placeholder="https://docs.google.com/forms/d/e/.../viewform"></div>
+        <div class="field"><label for="postForm">Post-class Google Form URL</label><input id="postForm" type="url" placeholder="https://docs.google.com/forms/d/e/.../viewform"></div>
+        <div class="field" style="grid-column:1/-1"><label for="sheetUrl">Google Sheet URL (responses)</label><input id="sheetUrl" type="url" placeholder="https://docs.google.com/spreadsheets/d/..."></div>
+      </div>
+      <div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:12px">
+        <button class="btn btn-primary" id="saveGoogle" type="button">Save links (local preview)</button>
+        <button class="btn btn-light" id="downloadConfig" type="button">Download config.js</button>
+        <button class="btn btn-light" id="downloadBlueprint" type="button">Download question blueprint CSV</button>
+        <button class="btn btn-light" id="openSheet" type="button">Open Google Sheet</button>
+      </div>
+      <div class="notice" id="googleNotice"></div>
+      <p style="margin:10px 0 0;font-size:.74rem;color:var(--muted)">“Save links” previews the links in this browser. To publish them for students, download <code>config.js</code>, replace <code>assets/config.js</code>, and redeploy the site.</p>
+    </div>
+
+    <div class="card">
+      <h2>How to connect in Google</h2>
+      <p><strong>Fast path:</strong> <a href="08_ET5001_Google_Forms_Setup.gs" download>download the Apps Script</a>, paste it into a new Google Apps Script project, and run <code>setupET5001()</code>. It creates the pre-class form, the post-class form and two linked response Sheets with all 22 items.</p>
+      <ol class="steps">
+        <li>Create two Google Forms: one for the pre-class survey and one for the post-class survey. Use the same 22 items and six sections as the site.</li>
+        <li>In each form, turn on “Collect email addresses” if you need follow-up, and add a short-answer question for the 6-digit matching code.</li>
+        <li>In the Responses tab, link each form to a Google Sheet. Keep the pre and post responses in separate sheets or add a “survey_type” column.</li>
+        <li>Paste the two form URLs and the Sheet URL above, then save. The course site will show the official form link on the matching tab.</li>
+        <li>If you prefer to keep the site survey, students can download the CSV and upload it to your LMS; the dashboard aggregates those files.</li>
+      </ol>
+      <p style="margin-top:12px">The question blueprint CSV lists all 22 items with their section and scale. Google Forms does not import CSV directly, but it is a clean copy-paste source.</p>
+    </div>
+
+    <div class="card">
+      <h2>Google Sheets-ready summary</h2>
+      <p>After importing student CSVs, use “Download summary CSV” in the Survey overview. In Google Sheets, choose <strong>File → Import → Upload</strong> and select the summary file. Each row is one respondent, with pre/post totals and section scores.</p>
+      <button class="btn btn-light" id="downloadSummary2" type="button">Download summary CSV</button>
+    </div>
+  </section>
+</main>
+
+<footer class="dash-footer">
+  ET5001 · Facilitator dashboard · Local-only prototype. No student data is uploaded to this site. Clear the dashboard when you are finished on a shared device.
+</footer>
+
+<script src="assets/survey-data.js"></script>
+<script src="assets/dashboard.js"></script>
+</body>
+</html>

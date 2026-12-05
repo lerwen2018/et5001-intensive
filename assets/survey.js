@@ -40,6 +40,46 @@
     }
   }
 
+  function loadGoogleConfig() {
+    const base = window.ET5001_CONFIG || {};
+    let local = {};
+    try {
+      local = JSON.parse(localStorage.getItem('et5001-google-config-v1') || '{}');
+    } catch (e) {
+      local = {};
+    }
+    return {
+      preForm: base.preForm || local.preForm || '',
+      postForm: base.postForm || local.postForm || '',
+      sheetUrl: base.sheetUrl || local.sheetUrl || ''
+    };
+  }
+
+  function updateOfficial() {
+    const cfg = loadGoogleConfig();
+    const url = currentType === 'pre' ? cfg.preForm : cfg.postForm;
+    const el = document.getElementById('surveyOfficial');
+    const link = document.getElementById('surveyOfficialLink');
+    const text = document.getElementById('surveyOfficialText');
+    const sheet = document.getElementById('surveySheetLink');
+    if (!el || !link) return;
+    if (url) {
+      el.hidden = false;
+      link.href = url;
+      text.textContent = currentType === 'pre'
+        ? 'Use the pre-class Google Form for the official submission.'
+        : 'Use the post-class Google Form for the official submission.';
+      if (cfg.sheetUrl) {
+        sheet.hidden = false;
+        sheet.href = cfg.sheetUrl;
+      } else {
+        sheet.hidden = true;
+      }
+    } else {
+      el.hidden = true;
+    }
+  }
+
   function saveState() {
     try {
       localStorage.setItem(STORAGE_KEY, JSON.stringify(state));
@@ -154,6 +194,7 @@
 
     updateProgress();
     updateTabUI();
+    updateOfficial();
   }
 
   function readDemo() {
@@ -376,6 +417,10 @@
         applyState();
         markNotice('');
       });
+    });
+
+    window.addEventListener('storage', (event) => {
+      if (event.key === 'et5001-google-config-v1') updateOfficial();
     });
 
     document.getElementById('surveyDownload')?.addEventListener('click', downloadCSV);
