@@ -16,8 +16,8 @@ No student data is uploaded to the site.
 CONTENTS
 --------
 index.html
-    The course website: overview, five-day plan, assessment, pre/post
-    surveys, QR access, landscape cards, student preparation and downloads.
+    The course website: overview, five-day plan, assessment, landscape cards,
+    student preparation and downloads.
 
 dashboard.html
     Facilitator dashboard: survey overview, team progress, Google Forms /
@@ -26,12 +26,12 @@ dashboard.html
 01_ET5001_Teaching_and_Assessment_Plan.docx
     Faculty-facing master document: course architecture, assessment briefs,
     the simplified four-category rubric, day-by-day run sheets, teaching
-    notes, student guide, survey blueprint and templates.
+    notes, student guide and templates.
 
 02_ET5001_Student_Pre-Course_Pack.docx
     Student-facing pre-course guide: what to bring, the five-day journey,
-    assessment at a glance, pre/post survey instructions and QR code,
-    customer discovery, AI rules and reflection prompts.
+    assessment at a glance, customer discovery, AI rules and reflection
+    prompts.
 
 03_ET5001_Team_Workbook.docx
     Printable team templates: charter, framework canvas, interview guide,
@@ -74,33 +74,21 @@ Components: participation 20%; individual reflection 30%; pitch 15%;
 evaluation 15%; report 20%. The three team components are peer-adjusted
 with the Individual Contribution Index (ICI).
 
-SURVEYS
--------
-The website includes pre-class and post-class versions of the same 22-item
-survey, adapted from the ET5131 pre-course survey. Students use a 6-digit
-matching code both times. Responses are stored in the browser and can be
-downloaded as a CSV for submission, or imported into the facilitator
-dashboard. If centralized collection is preferred, run 08_ET5001_Google_Forms_Setup.gs
-in Google Apps Script, then paste the published URLs into assets/config.js
-(or use the dashboard to generate config.js) and redeploy.
-
-GOOGLE FORMS SETUP (5 MINUTES)
--------------------------------
-1. Go to https://script.google.com and create a new project.
-2. Replace Code.gs with 08_ET5001_Google_Forms_Setup.gs.
-3. Run setupET5001() and authorise the script.
-4. Open the "ET5001 Survey Setup" sheet or View → Logs to copy the two
-   published form URLs and the two response-sheet URLs.
-5. Paste the form URLs into assets/config.js (or use the dashboard's
-   "Download config.js"), then redeploy the site. Students will see an
-   "Official form" button on the matching survey tab.
+SURVEY FILES (OPTIONAL, NOT LINKED FROM THE PUBLIC SITE)
+--------------------------------------------------------
+The public website no longer includes a survey section. The survey files
+remain in the package for optional use:
+- 06_ET5001_Survey_QR_Slides.pptx
+- 07_ET5001_Survey_Question_Blueprint.csv
+- 08_ET5001_Google_Forms_Setup.gs
+The facilitator dashboard still has survey import and Google Forms/Sheets
+tools if you decide to use them. The student pack and teaching plan no longer
+include survey instructions or QR codes.
 
 QR CODES
 --------
-The pre/post survey QR code points to:
-https://lerwen2018.github.io/et5001-intensive/#surveys
-The dashboard QR code points to:
-https://lerwen2018.github.io/et5001-intensive/dashboard.html
+QR images are retained in assets for the optional survey files, but they are
+not linked from the public site.
 
 KEY ASSUMPTIONS TO CONFIRM
 --------------------------

@@ -23,7 +23,6 @@
     <a href="#framework">Framework</a>
     <a href="#journey">5-Day Plan</a>
     <a href="#assessment">Assessment</a>
-    <a href="#surveys">Surveys</a>
     <a href="#downloads">Downloads</a>
   </nav>
   <div class="header-actions">
@@ -42,7 +41,6 @@
   <a href="#assessment">Assessment</a>
   <a href="#landscape">Landscapes</a>
   <a href="#prepare">Prepare</a>
-  <a href="#surveys">Surveys</a>
   <a href="#downloads">Downloads</a>
   <a href="#faq">FAQ</a>
 </nav>
@@ -76,8 +74,7 @@
       <a href="#assessment">Assessment &amp; rubrics</a>
       <a href="#landscape">Landscape cards</a>
       <a href="#prepare">Student prep</a>
-      <a href="#surveys">Surveys</a>
-      <a href="#downloads">Downloads</a>
+        <a href="#downloads">Downloads</a>
     </div>
   </div>
 
@@ -354,7 +351,7 @@
               <tr><td class="time">11:00</td><td class="session">Upload &amp; buffer</td><td>Final PDF upload; font and file-size check; Q&amp;A rehearsal; judges calibrate.</td><td class="output">Final submission</td></tr>
               <tr><td class="time">13:10</td><td class="session">Final showcase</td><td>Eight teams × 15 minutes: 10-minute pitch + 5-minute Q&amp;A. Judges score pitch and evaluation separately.</td><td class="output">Assessed pitch + evaluation</td></tr>
               <tr><td class="time">15:25</td><td class="session">Judges' feedback</td><td>Cross-cutting feedback; recognition for most validated, best ecosystem insight, best pitch, best interdisciplinary team.</td><td class="output">Verbal feedback</td></tr>
-              <tr><td class="time">15:55</td><td class="session">Course debrief</td><td>Return to the framework: what changed in your thinking? Introduce the individual reflection and remind students to complete the post-class survey with the same 6-digit code.</td><td class="output">Reflection brief</td></tr>
+              <tr><td class="time">15:55</td><td class="session">Course debrief</td><td>Return to the framework: what changed in your thinking? Introduce the individual reflection and its pathway comparison matrix.</td><td class="output">Reflection brief</td></tr>
               <tr><td class="time">16:15</td><td class="session">Peer assessment</td><td>Individual, confidential, online; five criteria; one strength and one improvement; contribution share.</td><td class="output">Peer ratings</td></tr>
               <tr><td class="time">17:00</td><td class="session">Cultural intelligence</td><td>CQ model; culture-map dimensions; critical incidents; personal CQ action plan; closing round.</td><td class="output">CQ action plan</td></tr>
             </tbody>
@@ -526,7 +523,6 @@
         <div>
           <h3 style="font-family:var(--serif);font-size:1.4rem;color:var(--navy);margin:0 0 12px">Before you arrive</h3>
           <ul class="check-list" id="checkList">
-            <li><label class="check-item"><input type="checkbox" data-check="survey"><span>Complete the pre-class survey in the Surveys section below (5–7 minutes) and save your 6-digit matching code.</span></label></li>
             <li><label class="check-item"><input type="checkbox" data-check="graham"><span>Read Paul Graham's “How to Get Startup Ideas” (20 minutes).</span></label></li>
             <li><label class="check-item"><input type="checkbox" data-check="outline"><span>Skim the course outline, assessment plan and rubrics.</span></label></li>
             <li><label class="check-item"><input type="checkbox" data-check="problems"><span>Bring three problems you care about and a one-minute story for one of them.</span></label></li>
@@ -535,7 +531,7 @@
             <li><label class="check-item"><input type="checkbox" data-check="consent"><span>Prepare a consent script: purpose, duration, recording permission, anonymity.</span></label></li>
             <li><label class="check-item"><input type="checkbox" data-check="name"><span>Bring a name card or sticky name tent.</span></label></li>
           </ul>
-          <p class="check-progress" id="checkProgress">0 of 8 complete</p>
+          <p class="check-progress" id="checkProgress">0 of 7 complete</p>
         </div>
         <div>
           <h3 style="font-family:var(--serif);font-size:1.4rem;color:var(--navy);margin:0 0 12px">Required readings</h3>
@@ -547,117 +543,6 @@
           </div>
         </div>
       </div>
-    </div>
-  </section>
-
-  <!-- SURVEYS -->
-  <section class="section" id="surveys">
-    <div class="section-inner">
-      <div class="section-head reveal">
-        <div>
-          <div class="section-label">Pre-class &amp; post-class</div>
-          <h2 class="section-title">Two pulses, the same 22 questions.</h2>
-        </div>
-      </div>
-      <p class="section-lead reveal">Complete the pre-class survey before Day 1 and the post-class survey after Day 5. The items are adapted from the ET5131 pre-course survey used by the teaching team. Use the same 6-digit matching code both times so that your responses can be paired anonymously.</p>
-
-      <div class="survey-access reveal">
-        <img class="survey-qr-img" src="assets/survey-qr.png" alt="QR code to open the ET5001 pre-class and post-class surveys">
-        <div>
-          <strong>Scan to open the surveys on your phone</strong>
-          <p>Point your camera at the code. Both the pre-class and post-class tabs are on the same page.</p>
-          <a href="https://lerwen2018.github.io/et5001-intensive/#surveys">lerwen2018.github.io/et5001-intensive/#surveys</a>
-        </div>
-      </div>
-
-      <div class="survey-shell reveal">
-        <div class="survey-top">
-          <div class="survey-tabs" role="tablist" aria-label="Survey timing">
-            <button class="survey-tab active" data-survey="pre" role="tab" aria-selected="true">
-              <strong>Pre-class</strong><span>Before Day 1</span>
-            </button>
-            <button class="survey-tab" data-survey="post" role="tab" aria-selected="false">
-              <strong>Post-class</strong><span>After Day 5</span>
-            </button>
-          </div>
-          <div class="survey-status">
-            <span id="surveySaved">Saved on this device</span>
-            <span id="surveyProgressLabel">0 of 22 answered</span>
-          </div>
-          <div class="survey-progress"><span id="surveyProgressBar"></span></div>
-        </div>
-
-        <div class="survey-official" id="surveyOfficial" hidden>
-          <div>
-            <strong>Official collection is open</strong>
-            <span id="surveyOfficialText">Use the Google Form for the official submission.</span>
-          </div>
-          <div class="survey-official-actions">
-            <a class="btn btn-primary btn-small" id="surveyOfficialLink" href="#" target="_blank" rel="noopener">Open official form</a>
-            <a class="btn btn-ghost btn-small" id="surveySheetLink" href="#" target="_blank" rel="noopener" hidden>View responses</a>
-          </div>
-        </div>
-
-        <form id="surveyForm" novalidate>
-          <div class="survey-intro">
-            <div>
-              <h3 id="surveyFormTitle">Pre-class survey</h3>
-              <p id="surveyIntro">Complete this before Day 1. It gives you a baseline and helps the teaching team understand the starting point of the cohort.</p>
-            </div>
-            <div class="survey-time">5–7 min</div>
-          </div>
-
-          <fieldset class="survey-block">
-            <legend>About you</legend>
-            <div class="survey-grid">
-              <div class="field">
-                <label for="sName">Name</label>
-                <input id="sName" name="sName" type="text" autocomplete="name" placeholder="Your full name">
-              </div>
-              <div class="field">
-                <label for="sEmail">Email</label>
-                <input id="sEmail" name="sEmail" type="email" autocomplete="email" placeholder="you@e.ntu.edu.sg">
-              </div>
-              <div class="field">
-                <label for="sProgramme">Programme / faculty</label>
-                <select id="sProgramme" name="sProgramme"></select>
-              </div>
-              <div class="field">
-                <label for="sYear">Year of study</label>
-                <select id="sYear" name="sYear"></select>
-              </div>
-              <div class="field">
-                <label for="sSustain">Previously taken a sustainability course?</label>
-                <select id="sSustain" name="sSustain"></select>
-              </div>
-              <div class="field">
-                <label for="sEntrepreneur">Previously taken an entrepreneurship course?</label>
-                <select id="sEntrepreneur" name="sEntrepreneur"></select>
-              </div>
-            </div>
-            <div class="field code-field">
-              <label for="sCode">Anonymous matching code</label>
-              <div class="code-row">
-                <input id="sCode" name="sCode" type="text" inputmode="numeric" pattern="[0-9]{6}" maxlength="6" placeholder="6 digits">
-                <button type="button" class="btn btn-ghost btn-small" id="surveyCodeGenerate">Generate</button>
-              </div>
-              <p class="field-help">Create a 6-digit code you will remember and reuse for the post-class survey. It lets us match responses without using your name.</p>
-            </div>
-          </fieldset>
-
-          <div id="surveySections"></div>
-
-          <div class="survey-actions">
-            <button type="button" class="btn btn-primary" id="surveyDownload">Finish &amp; download CSV</button>
-            <button type="button" class="btn btn-ghost" id="surveyCopy">Copy summary</button>
-            <button type="button" class="btn btn-ghost" id="surveyClear">Clear</button>
-            <span class="survey-notice" id="surveyNotice" role="status" aria-live="polite"></span>
-          </div>
-          <p class="survey-privacy">Your answers are stored in this browser only — they are not sent to a server. Download the CSV and submit it through the link shared by the course team. The course team uses aggregated, anonymised responses to improve the course and may use them for research on entrepreneurship education. Participation is voluntary; you may skip the survey. The 22 items and six sections follow the source survey.</p>
-        </form>
-      </div>
-
-      <p class="survey-source reveal">Question set adapted from the ET5131 pre-course survey used by the teaching team. The wording of the 22 items and the six section groupings are retained.</p>
     </div>
   </section>
 
@@ -693,28 +578,19 @@
           <span class="file-icon">PDF</span>
           <div><h4>Website print version</h4><p>A print-ready PDF of this site: the overview, all five day plans and the assessment summaries in one document.</p><span class="file-meta">PDF · A4 print</span></div>
         </a>
-        <a class="download-card reveal" href="06_ET5001_Survey_QR_Slides.pptx" download>
-          <span class="file-icon">PPTX</span>
-          <div><h4>Survey QR slides</h4><p>Three ready-to-use slides with QR codes for the pre-class survey, post-class survey and facilitator dashboard.</p><span class="file-meta">PowerPoint · 3 slides</span></div>
-        </a>
-        <a class="download-card reveal" href="07_ET5001_Survey_Question_Blueprint.csv" download>
-          <span class="file-icon">CSV</span>
-          <div><h4>Survey question blueprint</h4><p>The 22 items, six sections and scales in a clean CSV for copying into Google Forms or an LMS.</p><span class="file-meta">CSV · 22 items</span></div>
-        </a>
-        <a class="download-card reveal" href="08_ET5001_Google_Forms_Setup.gs" download>
-          <span class="file-icon">GS</span>
-          <div><h4>Google Forms setup script</h4><p>Run once in Google Apps Script to create the pre/post Google Forms and two linked response Sheets with all 22 items.</p><span class="file-meta">Apps Script · one-click setup</span></div>
-        </a>
+        
+        
+        
         <a class="download-card reveal" href="dashboard.html">
           <span class="file-icon">DASH</span>
-          <div><h4>Facilitator dashboard</h4><p>Import student CSVs, match pre/post codes, see section averages and track the eight teams. Local-only.</p><span class="file-meta">Web app · no data uploaded</span></div>
+          <div><h4>Facilitator dashboard</h4><p>Track the eight teams through the five days: milestones, notes and CSV export. Local-only.</p><span class="file-meta">Web app · no data uploaded</span></div>
         </a>
       </div>
 
       <div class="card reveal" style="margin-top:18px;display:flex;align-items:center;justify-content:space-between;gap:20px;flex-wrap:wrap">
         <div>
           <h3 style="margin-bottom:6px">Download the complete package</h3>
-          <p>All teaching files in one ZIP, including the website, QR slides, survey blueprint and dashboard.</p>
+          <p>All teaching files in one ZIP, including the website and facilitator dashboard.</p>
         </div>
         <a class="btn btn-primary" href="ET5001_Complete_Package.zip" download>Download ZIP</a>
       </div>
@@ -749,7 +625,7 @@
     </div>
     <div>
       <h5>Explore</h5>
-      <p><a href="#overview">Course architecture</a><br><a href="#journey">Day-by-day plan</a><br><a href="#assessment">Assessment &amp; rubrics</a><br><a href="#surveys">Pre/post surveys</a><br><a href="#downloads">Downloads</a><br><a href="dashboard.html" rel="nofollow">Facilitator dashboard</a></p>
+      <p><a href="#overview">Course architecture</a><br><a href="#journey">Day-by-day plan</a><br><a href="#assessment">Assessment &amp; rubrics</a><br><a href="#downloads">Downloads</a><br><a href="dashboard.html" rel="nofollow">Facilitator dashboard</a></p>
     </div>
     <div>
       <h5>Prepared for</h5>
@@ -762,9 +638,6 @@
   </div>
 </footer>
 
-<script src="assets/config.js"></script>
-<script src="assets/survey-data.js"></script>
-<script src="assets/survey.js"></script>
 <script src="assets/script.js"></script>
 </body>
 </html>
