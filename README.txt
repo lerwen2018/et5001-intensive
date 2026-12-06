@@ -70,9 +70,12 @@ Every component uses four categories, 25% each:
 3. Communication & Influence — communication; ILO 3, 5, 7
 4. Growth & Contribution — collaboration, resilience, care; ILO 5, 7
 
-Components: participation 20%; individual reflection 30%; pitch 15%;
-evaluation 15%; report 20%. The three team components are peer-adjusted
-with the Individual Contribution Index (ICI).
+Components: participation 20%; individual reflection presentation 15%
+(Day 3, 15:00–17:00, 3 minutes max); written reflection 15% (due 18 Dec);
+opportunity pitch 5% (Day 4, 15:00–17:00, 10 minutes + 5 Q&A); Full Proposal
+25% (Day 5, 13:10–15:10, 10 minutes + 5 Q&A); report 20% (due 26 Dec).
+The three team components are peer-adjusted with the Individual Contribution
+Index (ICI).
 
 SURVEY FILES (OPTIONAL, NOT LINKED FROM THE PUBLIC SITE)
 --------------------------------------------------------

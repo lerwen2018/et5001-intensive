@@ -306,13 +306,15 @@ td.output{color:var(--muted);font-size:.8rem}
 .weight-bar span{height:100%}
 .w-participation{background:#2e75b6}
 .w-reflection{background:#0b2a4a}
+.w-ref-pres{background:#5b8fc9}
+.w-ref-writ{background:#0b2a4a}
 .w-pitch{background:#1f8a70}
 .w-eval{background:#c9a227}
 .w-report{background:#c8553d}
 .weight-legend{display:flex;flex-wrap:wrap;gap:14px 22px;font-size:.72rem;color:var(--muted);margin-bottom:30px}
 .weight-legend i{display:inline-block;width:9px;height:9px;border-radius:3px;margin-right:6px}
 
-.assess-grid{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:14px;margin-bottom:34px}
+.assess-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-bottom:34px}
 .assess-card{
   background:var(--white);border:1px solid var(--line);border-radius:16px;padding:20px;
   box-shadow:var(--shadow-sm);
